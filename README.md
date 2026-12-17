@@ -94,7 +94,7 @@ What keeps it fast:
 
 ## Open items requiring company input (TODO)
 
-- Street address, office coordinates, working hours and CR number (`.env`). Phone (+974 6668 5108), WhatsApp and email (info@ammonqatar.com) are set.
+- Street address, office coordinates, working hours and CR number (`.env`). Phone (+974 5539 3731), WhatsApp and email (info@ammonqatar.com) are set.
 - Create the Facebook page **facebook.com/ammonqatar.qa** (handle matches Instagram), then set `NEXT_PUBLIC_SOCIAL_FACEBOOK`. A LinkedIn company page is also recommended.
 - Exact registered legal name in both languages.
 - Legal Follow-Up wording: confirm the operating model (referral to licensed external lawyers vs. in-house licensed capacity). Current text makes no claim of legal authority.

@@ -23,9 +23,9 @@ export const COMPANY = {
   /** TODO(owner): Commercial Registration number — rendered only when set. */
   crNumber: env('NEXT_PUBLIC_CR_NUMBER', ''),
   /** Verified business number (also used for WhatsApp unless overridden). */
-  phoneE164: env('NEXT_PUBLIC_PHONE_E164', '+97466685108'),
+  phoneE164: env('NEXT_PUBLIC_PHONE_E164', '+97455393731'),
   /** WhatsApp Business number, digits only. */
-  whatsappNumber: env('NEXT_PUBLIC_WHATSAPP_NUMBER', '97466685108').replace(/\D/g, ''),
+  whatsappNumber: env('NEXT_PUBLIC_WHATSAPP_NUMBER', '97455393731').replace(/\D/g, ''),
   /** Verified business email. */
   email: env('NEXT_PUBLIC_EMAIL', 'info@ammonqatar.com'),
   address: {
